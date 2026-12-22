@@ -80,8 +80,8 @@
     var ul = document.getElementById('skills-list');
     ul.replaceChildren.apply(ul, SKILLS.map(function (s) {
       var li = document.createElement('li');
-      li.appendChild(span('name', s.name));
-      li.appendChild(span('n', s.years + ' ' + t('label.years')));
+      li.appendChild(span('name', pick(s.name)));
+      li.appendChild(span('n', s.items));
       return li;
     }));
   }

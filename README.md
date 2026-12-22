@@ -1,6 +1,6 @@
 # xubmuajkub.github.io
 
-Personal portfolio site for Jason Daoeid — frontend engineer.
+Personal portfolio site for Daoeid (Jason) Nixathor — senior fullstack developer.
 
 Plain HTML, CSS and vanilla JS. No build step, no dependencies, no trackers.
 Push to `main` and GitHub Pages serves it.

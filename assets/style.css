@@ -1,4 +1,4 @@
-/* Jason Daoeid — portfolio. Dark terminal palette, light theme via prefers-color-scheme. */
+/* Daoeid (Jason) Nixathor — portfolio. Dark terminal palette, light theme via prefers-color-scheme. */
 
 :root {
   --bg: #0b0d0f;
@@ -210,18 +210,20 @@ h3 { font-size: 1rem; font-weight: 700; margin: 0; letter-spacing: -.01em; }
 .desc { margin: .55rem 0 0; max-width: var(--measure); color: var(--fg-dim); font-size: .85rem; }
 .meta { margin: .5rem 0 0; font-size: .78rem; color: var(--fg-faint); }
 
-.skills { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.skills { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); }
 .skills li {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: .6rem .8rem;
+  display: grid;
+  align-content: start;
+  gap: .3rem;
+  padding: .8rem 1rem;
   background: var(--bg-raise);
   border: 1px solid var(--line);
 }
-.skills .n { color: var(--fg-faint); font-size: .8rem; font-variant-numeric: tabular-nums; }
+.skills .name { font-weight: 700; }
+.skills .n { color: var(--fg-dim); font-size: .85rem; }
 
 .edu { margin: 0; }
+.edu + .edu { margin-top: .3rem; color: var(--fg-dim); }
 .edu .years { margin-left: .75rem; }
 
 .links { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
