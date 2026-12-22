@@ -67,8 +67,12 @@ const JOBS = [
 ];
 
 const SKILLS = [
-  { name:'React', years:7 }, { name:'React Native', years:7 },
-  { name:'TypeScript', years:6 }, { name:'Java', years:5 },
-  { name:'MySQL', years:5 }, { name:'MongoDB', years:5 },
-  { name:'NestJS', years:3 }, { name:'Angular', years:3 },
+  { name:{en:'Frontend',vi:'Frontend',th:'ฟรอนต์เอนด์',lo:'ດ້ານໜ້າ (Frontend)'},
+    items:'React, Next.js, TypeScript, Redux Toolkit, React Query, Tailwind CSS, Nuxt, Angular' },
+  { name:{en:'Mobile',vi:'Di động',th:'มือถือ',lo:'ມືຖື'},
+    items:'React Native, Expo, Flutter, Bluetooth LE, Android Studio, Xcode' },
+  { name:{en:'Backend',vi:'Backend',th:'แบ็กเอนด์',lo:'ດ້ານຫຼັງ (Backend)'},
+    items:'NestJS, Node.js, Java, Spring Boot, REST APIs, RabbitMQ' },
+  { name:{en:'Data and delivery',vi:'Dữ liệu và triển khai',th:'ข้อมูลและการส่งมอบระบบ',lo:'ຖານຂໍ້ມູນ ແລະ ການນຳໃຊ້ລະບົບ'},
+    items:'PostgreSQL, MySQL, MongoDB, Redis, Docker, AWS S3, Git, CI/CD' },
 ];

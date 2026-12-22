@@ -1,24 +1,20 @@
-# Jason Daoeid — Public CV Data
+# Daoeid (Jason) Nixathor — Public CV Data
 
 Public portfolio copy. Project display names and roles mirror `assets/data.js`.
 Project descriptions in `assets/desc.js` are available in English, Vietnamese,
 Thai and Lao. Project entries are grouped by category rather than engagement date.
 
-Frontend Engineer · 7 years experience
+Senior Fullstack Developer · 7+ years experience
 
 ## Skills
-| Skill | Years | Level |
-|---|---|---|
-| React | 7 | Expert |
-| React Native | 7 | Expert |
-| Java | 5 | Expert |
-| MySQL | 5 | Expert |
-| MongoDB | 5 | Expert |
-| Angular | 3 | Advanced |
+| Area | Skills |
+|---|---|
+| Frontend | React, Next.js, TypeScript, Redux Toolkit, React Query, Tailwind CSS, Nuxt, Angular |
+| Mobile | React Native, Expo, Flutter, Bluetooth LE, Android Studio, Xcode |
+| Backend | NestJS, Node.js, Java, Spring Boot, REST APIs, RabbitMQ |
+| Data and delivery | PostgreSQL, MySQL, MongoDB, Redis, Docker, AWS S3, Git, CI/CD |
 
-Also used: TypeScript, NestJS, Flutter, Android/iOS native tooling.
-
-Languages: English (advanced), Vietnamese.
+Languages: Lao (native), English (full professional).
 
 ## Employment
 | Company | Role | Duration |
@@ -58,4 +54,4 @@ Languages: English (advanced), Vietnamese.
 | iTruck | Web and mobile applications | Senior Fullstack Developer | Contributed to web and mobile application development. |
 
 ## Education
-Houston Community College in Vietnam — Sep 2015 – Sep 2019
+Associate Degree, Computer Science (Java Programming) — SaigonTech (Houston Community College in Vietnam), 2015 – 2019
