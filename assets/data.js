@@ -1,4 +1,7 @@
-// Public portfolio categories and roles, with per-language copy.
+// Project data. `type` and `role` carry per-language copy.
+const P = (id, name, company, stack, type, role, url) =>
+  ({ id, name, company, stack, type, role, url });
+
 const R = {
   sr:  {en:'Senior Developer',vi:'Lập trình viên cấp cao',th:'นักพัฒนาอาวุโส',lo:'ນັກພັດທະນາອາວຸໂສ'},
   jr:  {en:'Junior Developer',vi:'Lập trình viên',th:'นักพัฒนาระดับต้น',lo:'ນັກພັດທະນາລະດັບຕົ້ນ'},
@@ -8,53 +11,55 @@ const R = {
 };
 
 const T_ = {
-  "web": {
-    "en": "Web application",
-    "vi": "Ứng dụng web",
-    "th": "เว็บแอปพลิเคชัน",
-    "lo": "ແອັບເວັບ"
-  },
-  "mobile": {
-    "en": "Mobile application",
-    "vi": "Ứng dụng di động",
-    "th": "แอปมือถือ",
-    "lo": "ແອັບມືຖື"
-  },
-  "both": {
-    "en": "Web and mobile applications",
-    "vi": "Ứng dụng web và di động",
-    "th": "เว็บแอปและแอปมือถือ",
-    "lo": "ແອັບເວັບ ແລະ ແອັບມືຖື"
-  }
+  mobile:   {en:'Mobile application',vi:'Ứng dụng di động',th:'แอปมือถือ',lo:'ແອັບມືຖື'},
+  medical:  {en:'Medical app with IoT device integration',vi:'Ứng dụng y tế tích hợp thiết bị IoT',th:'แอปการแพทย์เชื่อมต่ออุปกรณ์ IoT',lo:'ແອັບການແພດເຊື່ອມຕໍ່ອຸປະກອນ IoT'},
+  ecom:     {en:'E-commerce platform',vi:'Nền tảng thương mại điện tử',th:'แพลตฟอร์มอีคอมเมิร์ซ',lo:'ແພລດຟອມອີຄອມເມີຊ'},
+  invest:   {en:'Investment app (Korea)',vi:'Ứng dụng đầu tư (Hàn Quốc)',th:'แอปการลงทุน (เกาหลี)',lo:'ແອັບການລົງທຶນ (ເກົາຫຼີ)'},
+  health:   {en:'Healthcare consulting app',vi:'Ứng dụng tư vấn sức khỏe',th:'แอปให้คำปรึกษาด้านสุขภาพ',lo:'ແອັບໃຫ້ຄຳປຶກສາສຸຂະພາບ'},
+  disclose: {en:'Corporate disclosure system',vi:'Hệ thống công bố thông tin doanh nghiệp',th:'ระบบเปิดเผยข้อมูลองค์กร',lo:'ລະບົບເປີດເຜີຍຂໍ້ມູນອົງກອນ'},
+  drive:    {en:'Secure file storage',vi:'Lưu trữ tệp bảo mật',th:'ระบบจัดเก็บไฟล์แบบปลอดภัย',lo:'ລະບົບເກັບໄຟລ໌ແບບປອດໄພ'},
+  ops:      {en:'Operator app',vi:'Ứng dụng vận hành',th:'แอปสำหรับผู้ดูแลระบบ',lo:'ແອັບສຳລັບຜູ້ດຳເນີນງານ'},
+  bank:     {en:'Virtual bank',vi:'Ngân hàng số',th:'ธนาคารเสมือน',lo:'ທະນາຄານເສມືອນ'},
+  neobank:  {en:'Green neobank',vi:'Ngân hàng số xanh',th:'นีโอแบงก์สายกรีน',lo:'ນີໂອແບັງສາຍຂຽວ'},
+  market:   {en:'Marketplace',vi:'Sàn giao dịch',th:'มาร์เก็ตเพลส',lo:'ຕະຫຼາດອອນລາຍ'},
+  dating:   {en:'Dating app',vi:'Ứng dụng hẹn hò',th:'แอปหาคู่',lo:'ແອັບຫາຄູ່'},
+  social:   {en:'Social commerce site',vi:'Trang thương mại xã hội',th:'เว็บโซเชียลคอมเมิร์ซ',lo:'ເວັບໂຊຊຽວຄອມເມີຊ'},
+  portal:   {en:'Clinician portal',vi:'Cổng dành cho nhân viên y tế',th:'พอร์ทัลสำหรับบุคลากรทางการแพทย์',lo:'ພອດທັນສຳລັບບຸກຄະລາກອນທາງການແພດ'},
+  hiring:   {en:'AI writing tool for hiring',vi:'Công cụ viết AI cho tuyển dụng',th:'เครื่องมือเขียนด้วย AI สำหรับสรรหาบุคลากร',lo:'ເຄື່ອງມືຂຽນດ້ວຍ AI ສຳລັບການສັນຫາ'},
+  wallet:   {en:'Mobile wallet',vi:'Ví di động',th:'กระเป๋าเงินบนมือถือ',lo:'ກະເປົາເງິນມືຖື'},
+  device:   {en:'Bluetooth LE companion app',vi:'Ứng dụng đồng hành thiết bị Bluetooth LE',th:'แอปคู่กับอุปกรณ์ Bluetooth LE',lo:'ແອັບຄູ່ກັບອຸປະກອນ Bluetooth LE'},
+  proprty:  {en:'Property management platform',vi:'Nền tảng quản lý bất động sản cho thuê',th:'แพลตฟอร์มบริหารจัดการที่พัก',lo:'ແພລດຟອມບໍລິຫານຈັດການທີ່ພັກ'},
+  platform: {en:'Email marketing platform',vi:'Nền tảng email marketing',th:'แพลตฟอร์มการตลาดผ่านอีเมล',lo:'ແພລດຟອມການຕະຫຼາດຜ່ານອີເມວ'},
 };
 
+// Roughly most recent first.
 const PROJECTS = [
-  { id:"agriculture-commerce", name:{"en": "my.farm", "vi": "my.farm", "th": "my.farm", "lo": "my.farm"}, type:T_.mobile, role:R.sr },
-  { id:"banking-application", name:{"en": "Green Nation", "vi": "Green Nation", "th": "Green Nation", "lo": "Green Nation"}, type:T_.both, role:R.fs },
-  { id:"booking-application", name:{"en": "Easy Camping", "vi": "Easy Camping", "th": "Easy Camping", "lo": "Easy Camping"}, type:T_.mobile, role:R.sr },
-  { id:"care-mobile", name:{"en": "Care Reach", "vi": "Care Reach", "th": "Care Reach", "lo": "Care Reach"}, type:T_.mobile, role:R.jr },
-  { id:"care-platform", name:{"en": "Care-Aid System", "vi": "Care-Aid System", "th": "Care-Aid System", "lo": "Care-Aid System"}, type:T_.both, role:R.sr },
-  { id:"commerce-platform", name:{"en": "Mercado", "vi": "Mercado", "th": "Mercado", "lo": "Mercado"}, type:T_.both, role:R.fs },
-  { id:"connected-device", name:{"en": "Sasha BLE", "vi": "Sasha BLE", "th": "Sasha BLE", "lo": "Sasha BLE"}, type:T_.mobile, role:R.sr },
-  { id:"corporate-reporting", name:{"en": "Pharma Disclosure System", "vi": "Pharma Disclosure System", "th": "Pharma Disclosure System", "lo": "Pharma Disclosure System"}, type:T_.web, role:R.sr },
-  { id:"dating-application", name:{"en": "Bulting", "vi": "Bulting", "th": "Bulting", "lo": "Bulting"}, type:T_.both, role:R.fs },
-  { id:"digital-banking", name:{"en": "Bylateral", "vi": "Bylateral", "th": "Bylateral", "lo": "Bylateral"}, type:T_.web, role:R.fs },
-  { id:"document-storage-mobile", name:{"en": "689Cloud Secure Drive Mobile", "vi": "689Cloud Secure Drive Mobile", "th": "689Cloud Secure Drive Mobile", "lo": "689Cloud Secure Drive Mobile"}, type:T_.mobile, role:R.sr },
-  { id:"document-storage-web", name:{"en": "689Cloud Secure Drive", "vi": "689Cloud Secure Drive", "th": "689Cloud Secure Drive", "lo": "689Cloud Secure Drive"}, type:T_.web, role:R.jr },
-  { id:"commerce-website", name:{"en": "PREF Inc", "vi": "PREF Inc", "th": "PREF Inc", "lo": "PREF Inc"}, type:T_.web, role:R.rjs },
-  { id:"education-marketplace", name:{"en": "Haksoop", "vi": "Haksoop", "th": "Haksoop", "lo": "Haksoop"}, type:T_.mobile, role:R.fs },
-  { id:"email-marketing", name:{"en": "Obello", "vi": "Obello", "th": "Obello", "lo": "Obello"}, type:T_.web, role:R.fs },
-  { id:"food-marketplace", name:{"en": "kookRule", "vi": "kookRule", "th": "kookRule", "lo": "kookRule"}, type:T_.both, role:R.fs },
-  { id:"health-consultation", name:{"en": "Self-Care", "vi": "Self-Care", "th": "Self-Care", "lo": "Self-Care"}, type:T_.both, role:R.sr },
-  { id:"healthcare-mobile", name:{"en": "HARKmed", "vi": "HARKmed", "th": "HARKmed", "lo": "HARKmed"}, type:T_.mobile, role:R.sr },
-  { id:"healthcare-portal", name:{"en": "HARKmed Web", "vi": "HARKmed Web", "th": "HARKmed Web", "lo": "HARKmed Web"}, type:T_.web, role:R.rjs },
-  { id:"investment-application", name:{"en": "BanCow", "vi": "BanCow", "th": "BanCow", "lo": "BanCow"}, type:T_.mobile, role:R.sr },
-  { id:"messaging-operations", name:{"en": "MessageClub Operator", "vi": "MessageClub Operator", "th": "MessageClub Operator", "lo": "MessageClub Operator"}, type:T_.mobile, role:R.rn },
-  { id:"mobile-wallet", name:{"en": "ON-CASH", "vi": "ON-CASH", "th": "ON-CASH", "lo": "ON-CASH"}, type:T_.mobile, role:R.rn },
-  { id:"property-platform", name:{"en": "Stayra", "vi": "Stayra", "th": "Stayra", "lo": "Stayra"}, type:T_.both, role:R.fs },
-  { id:"recruitment-writing", name:{"en": "SuperCoder Text Gen", "vi": "SuperCoder Text Gen", "th": "SuperCoder Text Gen", "lo": "SuperCoder Text Gen"}, type:T_.web, role:R.fs },
-  { id:"social-commerce", name:{"en": "Branway", "vi": "Branway", "th": "Branway", "lo": "Branway"}, type:T_.web, role:R.rjs },
-  { id:"vehicle-marketplace", name:{"en": "iTruck", "vi": "iTruck", "th": "iTruck", "lo": "iTruck"}, type:T_.both, role:R.fs }
+  P('stayra','Stayra','Freelance',['NestJS','TypeORM','PostgreSQL/PostGIS','Redis','Nuxt 4','Flutter','Next.js'],T_.proprty,R.fs,'https://stayra.la'),
+  P('bylateral','Bylateral','Innovators Hub Asia',['NestJS','Prisma','PostgreSQL','RabbitMQ','React'],T_.bank,R.fs),
+  P('harkmed-web','HARKmed Web','Innovators Hub Asia',['React','Redux Toolkit','TypeScript','Tailwind'],T_.portal,R.rjs,'https://www.harkmedical.com'),
+  P('obello','Obello','Innovators Hub Asia',['React','TypeScript','MUI','React Query','GrowthBook','Bun'],T_.platform,R.fs,'https://www.obello.com'),
+  P('msc','MessageClub Operator','DigiEx Group',['React Native','Expo','TypeScript','Tailwind'],T_.ops,R.rn),
+  P('oncash','ON-CASH','DigiEx Group',['React Native','React','NestJS','TypeScript','MySQL'],T_.wallet,R.rn),
+  P('harkmed','HARKmed','Innovators Hub Asia',['React Native','MySQL','MongoDB'],T_.medical,R.sr,'https://play.google.com/store/apps/details?id=com.harkmed.sashable'),
+  P('sasha','Sasha BLE','Freelance',['React Native','Redux Toolkit','TypeScript','Tailwind'],T_.device,R.sr,'https://play.google.com/store/apps/details?id=com.harkmed.sashable'),
+  P('greennation','Green Nation','DigiEx Group',['React Native','React','TypeScript','Tailwind'],T_.neobank,R.fs),
+  P('bulting','Bulting','DigiEx Group',['React Native','React','Redux','Java'],T_.dating,R.fs),
+  P('kookrule','kookRule','DigiEx Group',['React','React Native','Java'],T_.market,R.fs),
+  P('pref','PREF Inc','DigiEx Group',['React','MongoDB','MySQL'],T_.ecom,R.rjs),
+  P('haksoop','Haksoop','DigiEx Group',['React Native','NestJS','TypeORM','TypeScript'],T_.market,R.fs),
+  P('branway','Branway','DigiEx Group',['Next.js','React','MobX','TypeScript'],T_.social,R.rjs),
+  P('itruck','iTruck','DigiEx Group',['React Native','Expo','TypeScript','Java','MySQL'],T_.market,R.fs,'https://www.itruck.co.kr'),
+  P('mercado','Mercado','DigiEx Group',['React','React Native','Node.js'],T_.ecom,R.fs),
+  P('bancow','BanCow','DigiEx Group',['React Native','Expo','Redux Toolkit','TypeScript'],T_.invest,R.sr,'https://play.google.com/store/apps/details?id=com.stockeeper.stockeeperapp'),
+  P('camping','Easy Camping','DigiEx Group',['React Native','TypeScript'],T_.mobile,R.sr,'https://apps.apple.com/kr/app/id1596878645'),
+  P('myfarm','my.farm','689Cloud',['React Native','React','TypeScript','Android'],T_.ecom,R.sr),
+  P('supercoder','SuperCoder Text Gen','DigiEx Group',['Angular','TypeScript','Java'],T_.hiring,R.fs),
+  P('careaid','Care-Aid System','689Cloud',['React Native','Expo','Redux Toolkit','React'],T_.market,R.sr),
+  P('selfcare','Self-Care','689Cloud',['React Native','React','TypeScript'],T_.health,R.sr),
+  P('pharma','Pharma Disclosure System','689Cloud',['React','Java'],T_.disclose,R.sr),
+  P('drive-mobile','689Cloud Secure Drive Mobile','689Cloud',['React Native'],T_.drive,R.sr),
+  P('carereach','Care Reach','689Cloud',['NativeScript'],T_.mobile,R.jr),
+  P('drive-web','689Cloud Secure Drive','689Cloud',['Angular','AngularJS','Java'],T_.drive,R.jr,'https://689cloud.com'),
 ];
 
 const JOBS = [

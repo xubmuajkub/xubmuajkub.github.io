@@ -210,6 +210,16 @@ h3 { font-size: 1rem; font-weight: 700; margin: 0; letter-spacing: -.01em; }
 .desc { margin: .55rem 0 0; max-width: var(--measure); color: var(--fg-dim); font-size: .85rem; }
 .meta { margin: .5rem 0 0; font-size: .78rem; color: var(--fg-faint); }
 
+.stack { list-style: none; display: flex; flex-wrap: wrap; gap: .35rem; margin: .8rem 0 0; padding: 0; }
+.stack li {
+  font-size: .7rem;
+  letter-spacing: .04em;
+  padding: .18rem .45rem;
+  color: var(--fg-dim);
+  border: 1px solid var(--line);
+  background: var(--bg-raise);
+}
+
 .skills { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); }
 .skills li {
   display: grid;

@@ -53,7 +53,16 @@
       body.className = 'body';
 
       var h = document.createElement('h3');
-      h.textContent = pick(p.name);
+      if (p.url) {
+        var a = document.createElement('a');
+        a.href = p.url;
+        a.textContent = p.name;
+        a.rel = 'noopener noreferrer';
+        a.target = '_blank';
+        h.appendChild(a);
+      } else {
+        h.textContent = p.name;
+      }
       body.appendChild(h);
 
       body.appendChild(span('type', pick(p.type)));
@@ -67,8 +76,17 @@
 
       var meta = document.createElement('p');
       meta.className = 'meta';
-      meta.textContent = pick(p.role);
+      meta.textContent = pick(p.role) + ' · ' + p.company;
       body.appendChild(meta);
+
+      var ul = document.createElement('ul');
+      ul.className = 'stack';
+      p.stack.forEach(function (s) {
+        var i = document.createElement('li');
+        i.textContent = s;
+        ul.appendChild(i);
+      });
+      body.appendChild(ul);
 
       li.appendChild(body);
       return li;
